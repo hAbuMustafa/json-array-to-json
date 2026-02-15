@@ -1,0 +1,9 @@
+# modules
+/node_modules
+
+# work files
+*.json
+
+# always keep
+!tsconfig.json
+!package.json

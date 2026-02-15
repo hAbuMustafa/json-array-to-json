@@ -1,0 +1,22 @@
+{
+  "name": "json-array-to-json",
+  "version": "1.0.0",
+  "description": "Convert a JSON array to keyed JSON",
+  "keywords": [
+    "json",
+    "array",
+    "to",
+    "json",
+    "object"
+  ],
+  "license": "MIT",
+  "author": "hAbuMustafa",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@types/node": "^25.2.3"
+  }
+}
